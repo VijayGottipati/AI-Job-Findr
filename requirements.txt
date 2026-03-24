@@ -1,0 +1,11 @@
+# Career Coach & Job Matcher — local Ollama + ChromaDB + LangGraph
+fastapi>=0.115.0
+python-multipart>=0.0.9
+uvicorn[standard]>=0.32.0
+httpx>=0.27.0
+langgraph>=0.2.0
+langchain-core>=0.3.0
+chromadb>=0.5.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+pypdf>=5.0.0

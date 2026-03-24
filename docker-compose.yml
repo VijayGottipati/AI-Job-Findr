@@ -1,0 +1,17 @@
+# Optional: run ChromaDB as a server. The app defaults to persistent local Chroma
+# (PersistentClient) under ./chroma_data — no Docker required for development.
+#
+# To use this server instead, set CHROMA_HOST=chroma CHROMA_PORT=8000 in .env
+# and adjust app/utils/chroma_store.py to use HttpClient if you switch modes.
+services:
+  chroma:
+    image: chromadb/chroma:latest
+    ports:
+      - "8000:8000"
+    volumes:
+      - chroma_data:/chroma/chroma
+    environment:
+      - ANONYMIZED_TELEMETRY=False
+
+volumes:
+  chroma_data:
